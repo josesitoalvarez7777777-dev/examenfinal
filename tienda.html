@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia Jujutsu Tokio | Tienda</title>
+  <link rel="icon" type="image/png" href="img/3b8924c22faeb7c4019ca95996cd08ee.jpg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="estilos/estilos.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-lightning-charge-fill text-info me-2"></i> Jujutsu Tokio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="text-center mb-4">
+      <h1 class="fw-bold text-uppercase">Nuestros Productos</h1>
+      <p class="text-muted">Explora nuestra selección de herramientas malditas, talismanes y artículos oficiales de la Academia de Tokio.</p>
+
+      <button type="button" class="btn btn-outline-secondary btn-sm"
+        data-bs-toggle="popover"
+        data-bs-placement="bottom"
+        data-bs-trigger="click"
+        data-bs-title="Información de Envío"
+        data-bs-content="Despacho protegido con sello de contención y seguimiento en 24 a 48 horas.">
+        <i class="bi bi-truck me-1"></i> Información de Envío
+      </button>
+    </div>
+
+    <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active fw-semibold" id="tab-herramientas-btn" data-bs-toggle="tab" data-bs-target="#panel-herramientas" type="button" role="tab" aria-controls="panel-herramientas" aria-selected="true">
+          <i class="bi bi-shield-fill-exclamation text-danger me-1"></i> Herramientas Malditas
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold" id="tab-coleccion-btn" data-bs-toggle="tab" data-bs-target="#panel-coleccion" type="button" role="tab" aria-controls="panel-coleccion" aria-selected="false">
+          <i class="bi bi-stars text-warning me-1"></i> Uniformes y Colección
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="tiendaTabsContent">
+
+      <div class="tab-pane fade show active" id="panel-herramientas" role="tabpanel" aria-labelledby="tab-herramientas-btn">
+        <h4 class="fw-bold mb-3">Categoría Herramientas de Combate</h4>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/Sc0510286c1d74664a8aa574e417c3d58T.avif" class="card-img-top img-fluid" alt="Katana Canalizadora Grado 1" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Katana Canalizadora Grado 1</h5>
+                <p class="card-text text-muted small flex-grow-1">Hoja reforzada para transmitir energía maldita con estabilidad en combate cercano.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 180.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Incluye funda con sello de contención">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Katana Canalizadora Grado 1"
+                      data-precio="S/ 180.00"
+                      data-grado="Grado 1 — Combate directo"
+                      data-detalle="Diseñada para hechiceros de campo en Tokio. Mantiene el filo bajo descarga energética constante.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/s-l1200.jpg" class="card-img-top img-fluid" alt="Bastón Tripartito de Campo" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Bastón Tripartito de Campo</h5>
+                <p class="card-text text-muted small flex-grow-1">Arma articulada de tres tramos ideal para control de distancia y desarme.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 250.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Verificado para entrenamiento avanzado">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Bastón Tripartito de Campo"
+                      data-precio="S/ 250.00"
+                      data-grado="Grado Especial — Articulado"
+                      data-detalle="Estructura reforzada de alta resistencia con uniones giratorias para transiciones rápidas.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/images (3).jpeg" class="card-img-top img-fluid" alt="Set de Talismanes de Velo" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Set de Talismanes de Velo (x12)</h5>
+                <p class="card-text text-muted small flex-grow-1">Talismanes preparados para delimitar barreras y ocultar misiones de civiles.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 65.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Uso táctico en zonas urbanas">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Set de Talismanes de Velo (x12)"
+                      data-precio="S/ 65.00"
+                      data-grado="Grado 2 — Barrera"
+                      data-detalle="Paquete de 12 unidades listas para despliegue perimetral en intervenciones de campo.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="panel-coleccion" role="tabpanel" aria-labelledby="tab-coleccion-btn">
+        <h4 class="fw-bold mb-3">Categoría Uniformes y Colección</h4>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/1331245li2qb1.png" class="card-img-top img-fluid" alt="Venda Supresora Seis Ojos" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Venda Supresora Seis Ojos</h5>
+                <p class="card-text text-muted small flex-grow-1">Cinta oscura diseñada para reducir la saturación visual por flujo energético.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 45.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Tejido ligero y ajustable">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Venda Supresora Seis Ojos"
+                      data-precio="S/ 45.00"
+                      data-grado="Accesorio Oficial"
+                      data-detalle="Inspirada en la indumentaria de entrenamiento de Satoru Gojo para descanso sensorial.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/il_fullxfull.8887014831_g422.webp" class="card-img-top img-fluid" alt="Chaqueta Oficial Colegio Tokio" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Chaqueta Oficial Colegio Tokio</h5>
+                <p class="card-text text-muted small flex-grow-1">Uniforme reglamentario con cuello alto y botones metálicos de la Academia.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 140.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Tallas S, M, L y XL">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Chaqueta Oficial Colegio Tokio"
+                      data-precio="S/ 140.00"
+                      data-grado="Uniforme de Sede"
+                      data-detalle="Confección resistente pensada para sesiones de entrenamiento y misiones oficiales.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/images (2).jpeg" class="card-img-top img-fluid" alt="Anillo Vínculo de Colección" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Anillo Vínculo de Colección</h5>
+                <p class="card-text text-muted small flex-grow-1">Pieza conmemorativa en aleación metálica con estuche de resguardo.</p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold text-primary fs-5">S/ 55.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm"
+                      data-bs-toggle="tooltip"
+                      data-bs-placement="top"
+                      data-bs-title="Incluye caja de presentación">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-dark btn-sm btn-ficha"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalFichaProducto"
+                      data-nombre="Anillo Vínculo de Colección"
+                      data-precio="S/ 55.00"
+                      data-grado="Edición Especial"
+                      data-detalle="Réplica de colección asociada al vínculo energético de Yuta Okkotsu.">
+                      Ficha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalFichaProducto" tabindex="-1" aria-labelledby="fichaTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-light">
+          <h5 class="modal-title" id="fichaTitulo">Ficha del Producto</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <span class="badge bg-info text-dark mb-2" id="fichaGrado">Grado</span>
+          <p class="mb-2" id="fichaDetalle">Detalle del producto.</p>
+          <p class="fw-bold fs-5 text-primary mb-0">Precio: <span id="fichaPrecio">S/ 0.00</span></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html" class="btn btn-success"><i class="bi bi-cart-check me-1"></i> Solicitar Pedido</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span><i class="bi bi-shield-shaded text-info me-1"></i> Academia Jujutsu Tokio — Equipamiento autorizado.</span>
+      <div>
+        <a href="index.html" class="text-light text-decoration-none me-3">Inicio</a>
+        <a href="nosotros.html" class="text-light text-decoration-none me-3">Nosotros</a>
+        <a href="contacto.html" class="text-light text-decoration-none">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+        new bootstrap.Tooltip(el);
+      });
+
+      document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
+        new bootstrap.Popover(el);
+      });
+
+      const modalEl = document.getElementById('modalFichaProducto');
+      if (modalEl) {
+        modalEl.addEventListener('show.bs.modal', function (event) {
+          const trigger = event.relatedTarget;
+          if (!trigger) return;
+          document.getElementById('fichaTitulo').textContent = trigger.getAttribute('data-nombre') || 'Ficha del Producto';
+          document.getElementById('fichaGrado').textContent = trigger.getAttribute('data-grado') || '';
+          document.getElementById('fichaDetalle').textContent = trigger.getAttribute('data-detalle') || '';
+          document.getElementById('fichaPrecio').textContent = trigger.getAttribute('data-precio') || '';
+        });
+      }
+    });
+  </script>
+</body>
+</html>
